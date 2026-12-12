@@ -5,7 +5,7 @@ primary_region = "sin"
   dockerfile = "Dockerfile"
 
 [[mounts]]
-  source = "data"
+  source = "yapspace_data"
   destination = "/data"
   auto_extend_size_threshold = 80
   auto_extend_size_increment = "1GB"
