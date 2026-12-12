@@ -1,4 +1,4 @@
-# Chai Docs
+# yapspace
 
 A minimal browser-based writing space inspired by the supplied reference. Built with React, Vite, and CodeMirror 6.
 
