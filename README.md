@@ -54,30 +54,14 @@ The production site is generated in `dist/` and served with the collaboration
 server at http://localhost:3001. `npm run preview` previews only the static
 Vite build; it does not provide the WebSocket collaboration server.
 
-## Deploy free on Vercel
+## Deploy on Fly.io
 
-1. Create a GitHub repository, for example `chai-docs`.
-2. From this project folder run:
+The Fly configuration runs the Express and WebSocket server alongside the Vite
+build, and stores SQLite data on the mounted `/data` volume. Deploy with:
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial Chai Docs project"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/chai-docs.git
-   git push -u origin main
-   ```
-
-3. Sign in at https://vercel.com using GitHub.
-4. Choose **Add New → Project**, import `chai-docs`.
-5. Keep the defaults:
-   - Framework preset: Vite
-   - Build command: `npm run build`
-   - Output directory: `dist`
-6. Click **Deploy**. Vercel gives you a public HTTPS URL.
-7. Future `git push` operations to `main` automatically trigger a new deployment.
-
-`vercel.json` provides SPA routing fallback.
+```bash
+fly deploy
+```
 
 ## Important sharing note
 

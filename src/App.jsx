@@ -211,7 +211,8 @@ export default function App() {
         </div>
         <footer className="footer">
           <span><span className={`live-dot ${connected ? "" : "offline"}`} /> {connected ? "Live — collaborative editing" : "Connecting..."}</span>
-          <span>/{slug}</span>
+          <span className="footer-credit">Developed by Manibhushan</span>
+          <span className="footer-slug">/{slug}</span>
         </footer>
       </section>
     </main>

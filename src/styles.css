@@ -53,5 +53,5 @@ button { font: inherit; }
   .tool { padding: 6px; gap: 4px; }
   .toolbar-right { font-size: 9px; gap: 5px; }
   .footer { font-size: 10px; }
-  .footer > span:last-child { display: none; }
+  .footer-slug { display: none; }
 }
